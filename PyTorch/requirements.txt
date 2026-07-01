@@ -1,0 +1,6 @@
+torch 
+torchvision 
+torchaudio
+ipykernel
+numpy
+pandas
